@@ -1,0 +1,2 @@
+Published artifact: https://claude.ai/artifact/41TJTxTXt2rDzkGZixVQNe
+This backup file is byte-identical to the published page (verified by SHA-256 on the day of backup).

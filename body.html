@@ -1,0 +1,30 @@
+</style>
+</head>
+<body>
+<main>
+<div class="stage">
+<canvas id="c" width="640" height="360" aria-label="Stickman fighting game"></canvas>
+<button class="mb" id="mb" aria-label="Menu">❚❚</button>
+<div class="deck">
+<div class="mv"><button class="c" data-k="u">▲</button><button class="c" data-k="l">◀</button><button class="c" data-k="r">▶</button></div>
+<button class="c" data-k="b">Block</button>
+<div class="ac"><button class="c" data-k="o" id="cb">Combo</button><button class="c" data-k="f">Skill</button><button class="c lk" data-k="x" id="ub">Ult</button><button class="c" data-k="h">Chi</button><button class="c" data-k="p">Punch</button><button class="c" data-k="k">Kick</button></div>
+</div>
+<div class="menu" id="menu" hidden>
+<h2 id="mh">Paused</h2>
+<button class="pill" id="mcamp">Campaign</button>
+<button class="pill" id="mfree">Free fight</button>
+<button class="pill" id="mchar">Character</button>
+<button class="pill" id="mpatch">Patch notes</button>
+<button class="pill" id="resume">Resume</button>
+<button class="pill" id="restart">Restart match</button>
+<button class="pill" id="snd" aria-pressed="true">Sound: On</button>
+<div>Difficulty</div>
+<div class="seg"><button class="pill" data-d="Easy" aria-pressed="false">Easy</button><button class="pill" data-d="Normal" aria-pressed="true">Normal</button><button class="pill" data-d="Hard" aria-pressed="false">Hard</button><button class="pill" data-d="Insane" aria-pressed="false">Insane</button></div>
+<small>Higher difficulty makes the CPU react faster, block more and hit harder. It applies right away.</small>
+<small>Keyboard: A/D move, W jump, S block, J punch, K kick, I combo, L skill, hold C for chi, Esc for this menu. Chi gives 10 energy and 5 HP per second but you can’t move. Costs: punch 3, kick 5, combo 10, skill 32, ultimate 70. First to win 2 rounds takes the match.</small>
+</div>
+<div class="menu" id="story" hidden></div>
+</div>
+</main>
+<script>
